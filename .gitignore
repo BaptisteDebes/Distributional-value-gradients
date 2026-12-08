@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+wandb/
+videos/
+runs/
+jax_cache/
+.DS_Store
+.vscode/
+.idea/
